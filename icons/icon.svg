@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Glice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#1a1a22"/>
+      <stop offset="100%" stop-color="#0b0b0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="114" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#00ff88" stroke-opacity="0.18" stroke-width="4"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 118 C256 118 154 246 154 320 C154 382.96 199.04 428 256 428 C312.96 428 358 382.96 358 320 C358 246 256 118 256 118 Z" fill="#00ff88" fill-opacity="0.14" stroke="#00ff88" stroke-width="10"/>
+    <path d="M206 334 A58 58 0 0 0 306 334" stroke="#00ff88" stroke-width="12"/>
+    <circle cx="256" cy="334" r="8" fill="#00ff88"/>
+    <path d="M220 334 L208 346" stroke="#00ff88" stroke-width="10"/>
+    <path d="M256 296 L256 278" stroke="#00ff88" stroke-width="10"/>
+    <path d="M292 334 L304 346" stroke="#00ff88" stroke-width="10"/>
+  </g>
+</svg>
